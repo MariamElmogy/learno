@@ -117,7 +117,7 @@ integration_test/  end-to-end app and voice flows (capture the screenshots above
 [Google AI Studio](https://aistudio.google.com/apikey).
 
 ```bash
-git clone https://github.com/<your-username>/learno.git
+git clone https://github.com/MariamElmogy/learno.git
 cd learno
 flutter pub get
 
