@@ -1,0 +1,58 @@
+name: learno
+description: "Learno — learn English words you will actually use, and speak with confidence."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management + value equality
+  flutter_bloc: ^9.1.1
+  equatable: ^3.0.0
+
+  # Functional error handling + dependency injection
+  dartz: ^0.10.1
+  get_it: ^9.3.0
+
+  # Google AI (Gemini) REST calls
+  dio: ^5.11.1
+
+  # Local storage (plain JSON maps, no code generation)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Voice: read words/replies aloud + hear the learner speak
+  flutter_tts: ^4.2.5
+  speech_to_text: ^7.5.0
+
+  # Daily quiz reminder
+  flutter_local_notifications: ^22.3.3
+  timezone: ^0.11.2
+  flutter_timezone: ^5.1.1
+
+  # Misc
+  uuid: ^4.6.0
+  intl: ^0.20.3
+  audioplayers: ^6.7.1
+  path_provider: ^2.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  # Bundled so text renders instantly and offline (no runtime font download).
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito.ttf
